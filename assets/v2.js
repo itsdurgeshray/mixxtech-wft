@@ -346,14 +346,14 @@
   let fw = 0, fh = 0;
   const sizeFilm = () => {
     const W = pin.clientWidth, H = pin.clientHeight;
-    if (W / H >= 1) { fw = Math.max(W, H * 16 / 9); fh = fw * 9 / 16; }
+    if (W / H >= 1) { fw = Math.max(W, H * 16 / 9) * 0.8; fh = fw * 9 / 16; }
     else { fw = W * (W < 600 ? 2.05 : 1.32); fh = fw * 9 / 16; }
     fw = Math.round(fw / 2) * 2; fh = Math.round(fh / 2) * 2;
     film.style.setProperty('--fw', fw + 'px');
     film.style.setProperty('--fh', fh + 'px');
     const wide = W / H >= 1;
     film.style.left = wide ? `calc(50% + ${Math.round(Math.min(W * .1, 170))}px)` : '50%';
-    film.style.top = wide ? '55%' : '47%';
+    film.style.top = wide ? '54%' : '47%';
   };
   sizeFilm(); addEventListener('resize', () => { sizeFilm(); renderStory(lastP); });
   const place = (el, P, k, p) => {

@@ -308,3 +308,10 @@ a:hover>.roll::after,button:hover>.roll::after,a:hover .roll::after,.btn:hover .
 /* mega menu always matches the bar width (incl. compact state) */
 .mega{max-width:calc(var(--wrap) - 2*var(--gut) + 32px);transition:height .5s var(--e-out),opacity .3s,transform .5s var(--e-out),visibility .3s,max-width .7s var(--e-out)}
 .nav.is-compact .mega{max-width:980px}
+
+/* hero copy centred in the viewport; news bar pinned to the bottom */
+@media (min-width:961px) and (orientation:landscape){
+  .hero{justify-content:center}
+  .hero__body{margin:0 auto;padding-top:0}
+  .newsbar{position:absolute;left:0;right:0;bottom:0}
+}
