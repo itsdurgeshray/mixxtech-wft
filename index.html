@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixx Technologies</title>
+<meta name="description" content="Fueling intelligence with silicon level connectivity.">
+<link rel="icon" href="assets/img/mark.png">
+<script>
+  (function(){var t;try{t=localStorage.getItem('mixx-theme')}catch(e){}
+  if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+  document.documentElement.setAttribute('data-theme',t);
+  if(/[?&]figma/.test(location.search)||navigator.webdriver){document.documentElement.classList.add('figma')}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img2/hero-dark.jpg">
+<link rel="stylesheet" href="assets/v2.css">
+<link rel="stylesheet" href="assets/v3.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__bar">
+    <a class="nav__logo" href="https://mixxtech.io/" aria-label="Mixx Technologies home">
+      <img class="only-light" src="assets/img/logo-light.png" alt="Mixx Technologies" width="640" height="360">
+      <img class="only-dark" src="assets/img/logo-dark.png" alt="" width="640" height="360">
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <span class="nav__hover" aria-hidden="true"></span>
+      <button class="nav__item" type="button" data-mega="product" aria-expanded="false" aria-controls="mega"><span class="roll" data-t="Product"><i>Product</i></span><svg class="chev" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 4 2.5 2.5L7.5 4"/></svg></button>
+      <a class="nav__item" href="https://mixxtech.io/technology/"><span class="roll" data-t="Technology"><i>Technology</i></span></a>
+      <button class="nav__item" type="button" data-mega="company" aria-expanded="false" aria-controls="mega"><span class="roll" data-t="Company"><i>Company</i></span><svg class="chev" width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 4 2.5 2.5L7.5 4"/></svg></button>
+      <a class="nav__item" href="https://mixxtech.io/media/"><span class="roll" data-t="Media"><i>Media</i></span></a>
+    </nav>
+
+    <div class="nav__end">
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme">
+        <svg class="ic-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+        <svg class="ic-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/></svg>
+      </button>
+      <a class="btn btn--solid btn--sm nav__cta" href="mailto:info@mixxtech.io"><span class="roll" data-t="Email Us"><i>Email Us</i></span><span class="port"><svg class="a1" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="a2" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+    <span class="nav__progress" aria-hidden="true"><i id="navProg"></i></span>
+  </div>
+
+  <div class="mega" id="mega" aria-hidden="true">
+    <div class="mega__clip">
+      <div class="mega__pane" data-pane="product">
+        <div class="mega__col">
+          <p class="mono mega__label">Product</p>
+          <a class="mega__big" href="https://mixxtech.io/product/" data-prev="hero">
+            <span>SxC™ Expanded Beam Optical Connector</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="mega__big" href="https://mixxtech.io/technology/" data-prev="xray">
+            <span>Technology</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="mega__brief" href="https://mixxtech.io/product/#ds-open-popup-8">
+            <span class="mega__briefic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
+            <span><b>Download Product Brief</b><em class="mono">SxC™ Connector</em></span>
+          </a>
+        </div>
+        <div class="mega__col">
+          <p class="mono mega__label">Our Solutions</p>
+          <a class="mega__row" href="#solutions" data-goto="0" data-prev="engine"><span class="mono">01</span>The Engine</a>
+          <a class="mega__row" href="#solutions" data-goto="1" data-prev="package"><span class="mono">02</span>The Package</a>
+          <a class="mega__row" href="#solutions" data-goto="2" data-prev="system"><span class="mono">03</span>The System</a>
+        </div>
+        <a class="mega__feature" id="megaPrev" href="https://mixxtech.io/product/">
+          <span class="mega__img">
+            <img class="is-on" data-k="hero" src="assets/img2/hero-dark.jpg" alt="" loading="lazy">
+            <img data-k="engine" src="assets/img2/s-engine.jpg" alt="" loading="lazy">
+            <img data-k="package" src="assets/img2/s-package.jpg" alt="" loading="lazy">
+            <img data-k="system" src="assets/img2/s-system.jpg" alt="" loading="lazy">
+            <img data-k="xray" src="assets/img2/xray.jpg" alt="" loading="lazy">
+          </span>
+          <span class="mega__ftxt">
+            <span class="mono">Enabling Next-Gen AI Connectivity</span>
+            <span class="mega__ftitle">Mixx Launches SxC™ Connector for High-Radix Scale-Up and Multi-Petabit Connectivity</span>
+          </span>
+        </a>
+      </div>
+
+      <div class="mega__pane" data-pane="company">
+        <div class="mega__col">
+          <p class="mono mega__label">Company</p>
+          <a class="mega__big" href="https://mixxtech.io/about/"><span>About</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="mega__big" href="https://mixxtech.io/leadership/"><span>Leadership</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="mega__big" href="https://mixxtech.io/careers/"><span>Careers</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="mega__big" href="https://mixxtech.io/contact/"><span>Contact</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="mega__col">
+          <p class="mono mega__label">Connect</p>
+          <a class="mega__row" href="https://mixxtech.io/media/"><span class="mono">↗</span>Media</a>
+          <a class="mega__row" href="https://www.linkedin.com/company/mixxtech/" target="_blank" rel="noopener"><span class="mono">↗</span>LinkedIn</a>
+          <a class="mega__row" href="https://onwhitepaper.com/" target="_blank" rel="noopener"><span class="mono">↗</span>OnWhitePaper</a>
+          <a class="mega__row" href="mailto:info@mixxtech.io"><span class="mono">↗</span>Email Us</a>
+        </div>
+        <a class="mega__feature" href="https://mixxtech.io/mixx-technologies-raises-33m-series-a-to-redefine-ai-infrastructure-through-full-stack-optical-integration/">
+          <span class="mega__img"><img class="is-on" src="assets/img2/s-package.jpg" srcset="assets/img2/s-package-m.jpg 1280w, assets/img2/s-package.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="" loading="lazy"></span>
+          <span class="mega__ftxt">
+            <span class="mono">Oversubscribed $33M Series A round validates Mixx's Vision to:</span>
+            <span class="mega__ftitle">Redefine AI Infrastructure through Full-Stack Optical Integration</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<div class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet__in">
+    <a class="sheet__a" href="https://mixxtech.io/">Home</a>
+    <details class="sheet__acc">
+      <summary class="sheet__a">Product<i></i></summary>
+      <div class="sheet__sub">
+        <a href="https://mixxtech.io/product/">SxC™ Expanded Beam Optical Connector</a>
+        <a href="#solutions" data-goto="0">The Engine</a>
+        <a href="#solutions" data-goto="1">The Package</a>
+        <a href="#solutions" data-goto="2">The System</a>
+      </div>
+    </details>
+    <a class="sheet__a" href="https://mixxtech.io/technology/">Technology</a>
+    <details class="sheet__acc">
+      <summary class="sheet__a">Company<i></i></summary>
+      <div class="sheet__sub">
+        <a href="https://mixxtech.io/about/">About</a>
+        <a href="https://mixxtech.io/leadership/">Leadership</a>
+        <a href="https://mixxtech.io/careers/">Careers</a>
+        <a href="https://mixxtech.io/contact/">Contact</a>
+      </div>
+    </details>
+    <a class="sheet__a" href="https://mixxtech.io/media/">Media</a>
+    <div class="sheet__foot">
+      <a class="btn btn--solid" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+      <a class="btn btn--line" href="mailto:info@mixxtech.io"><span class="roll" data-t="Email Us"><i>Email Us</i></span></a>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__media" aria-hidden="true">
+    <div class="hero__zoom">
+      <img class="hero__img only-dark-img" src="assets/img2/hero-dark.jpg" srcset="assets/img2/hero-dark-m.jpg 1650w, assets/img2/hero-dark.jpg 3300w" sizes="(max-width:960px) 160vw, 100vw" alt="" width="3300" height="1188" fetchpriority="high">
+      <img class="hero__img only-light-img" src="assets/img2/hero-light.jpg" srcset="assets/img2/hero-light-m.jpg 1650w, assets/img2/hero-light.jpg 3300w" sizes="(max-width:960px) 160vw, 100vw" alt="" width="3300" height="1188">
+    </div>
+    <div class="hero__glint"></div>
+    <div class="hero__shade"></div>
+  </div>
+
+  <div class="hero__body wrap">
+    <a class="proof" href="https://mixxtech.io/mixx-technologies-raises-33m-series-a-to-redefine-ai-infrastructure-through-full-stack-optical-integration/">
+      <span class="proof__tag mono">$33M</span><span class="proof__txt">Oversubscribed Series A</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <h1 class="h1 hero__title"><span class="ln"><span>Fueling intelligence</span></span> <span class="ln"><span>with silicon level</span></span> <span class="ln"><span>connectivity</span></span></h1>
+    <div class="hero__cta">
+      <a class="btn btn--solid btn--lg" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+      <a class="btn btn--line btn--lg" href="mailto:info@mixxtech.io"><span class="roll" data-t="Email Us"><i>Email Us</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+
+  <div class="newsbar wrap" id="news" aria-roledescription="carousel" aria-label="Latest from Mixx">
+    <div class="newsbar__in">
+      <div class="newsbar__meta">
+        <span class="live mono">Latest</span>
+        <span class="mono newsbar__count"><b id="newsIdx">01</b><em>/ 05</em></span>
+      </div>
+      <div class="newsbar__track">
+        <a class="nb is-on" href="https://mixxtech.io/mixx-launches-sxc-connector-for-high-radix-scale-up-and-multi-petabit-connectivity/">
+          <span class="nb__eyebrow">Enabling Next-Gen AI Connectivity</span>
+          <span class="nb__title">Mixx Launches SxC™ Connector for High-Radix Scale-Up and Multi-Petabit Connectivity</span>
+          <span class="link nb__cta">Read More<i class="arw"></i></span>
+        </a>
+        <a class="nb" href="https://mixxtech.io/mixx-technologies-announces-manufacturing-collaboration-with-kaynes-semicon/">
+          <span class="nb__eyebrow">Scaling Production Through Partnership</span>
+          <span class="nb__title">Mixx Technologies Announces Manufacturing Collaboration with Kaynes Semicon</span>
+          <span class="link nb__cta">Read More<i class="arw"></i></span>
+        </a>
+        <a class="nb" href="https://mixxtech.io/us-deeptech-mixx-buys-chip-ip-company-sophic-inks-three-year-kaynes-pact/">
+          <span class="nb__eyebrow">Strategic Semiconductor Acquisition Announced</span>
+          <span class="nb__title">Mixx Technologies Acquires Sophic Silicon Technologies</span>
+          <span class="link nb__cta">Read More<i class="arw"></i></span>
+        </a>
+        <a class="nb" href="https://mixxtech.io/mixx-technologies-raises-33m-series-a-to-redefine-ai-infrastructure-through-full-stack-optical-integration/">
+          <span class="nb__eyebrow">Oversubscribed $33M Series A round validates Mixx's Vision to:</span>
+          <span class="nb__title">Redefine AI Infrastructure through Full-Stack Optical Integration</span>
+          <span class="link nb__cta">Read the Press Release<i class="arw"></i></span>
+        </a>
+        <a class="nb" href="https://mixxtech.io/mixx-technologies-announces-appointment-of-bc-ooi-as-board-member/">
+          <span class="nb__eyebrow">Mixx Appoints a New Board Member</span>
+          <span class="nb__title">BC Ooi Appointed as the Independent Board Member</span>
+          <span class="link nb__cta">Read More<i class="arw"></i></span>
+        </a>
+      </div>
+      <div class="newsbar__ctrl">
+        <div class="segs" role="tablist" aria-label="Choose story">
+          <button role="tab" aria-label="Story 1"><i></i></button><button role="tab" aria-label="Story 2"><i></i></button><button role="tab" aria-label="Story 3"><i></i></button><button role="tab" aria-label="Story 4"><i></i></button><button role="tab" aria-label="Story 5"><i></i></button>
+        </div>
+        <button class="rnd" id="newsPrev" aria-label="Previous story"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+        <button class="rnd" id="newsNext" aria-label="Next story"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERFORMANCE ============ -->
+<section class="perf" id="perf">
+  <div class="wrap">
+    <p class="perf__lead">Ultra-efficient connectivity fabric to enable <b>boundless performance</b> for your most ambitious workloads.</p>
+
+    <div class="inst">
+      <article class="cell" id="cellPlatform">
+        <span class="tk tk--tl"></span><span class="tk tk--tr"></span><span class="tk tk--bl"></span><span class="tk tk--br"></span>
+        <div class="cell__viz">
+          <svg class="rings" viewBox="0 0 360 220" aria-hidden="true">
+            <defs>
+              <linearGradient id="ringG" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#DF1119"/><stop offset="1" stop-color="#1282E9"/></linearGradient>
+              <radialGradient id="ringCore"><stop offset="0" stop-color="#1282E9" stop-opacity=".35"/><stop offset="1" stop-color="#1282E9" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle class="ring__halo" cx="180" cy="110" r="96" fill="url(#ringCore)"/>
+            <g class="ring" data-from="-62,-26"><circle cx="180" cy="110" r="58"/><text class="mono" x="180" y="38" text-anchor="middle">Compute</text></g>
+            <g class="ring" data-from="62,-26"><circle cx="180" cy="110" r="58"/><text class="mono" x="180" y="38" text-anchor="middle">Memory</text></g>
+            <g class="ring" data-from="0,46"><circle cx="180" cy="110" r="58"/><text class="mono" x="180" y="196" text-anchor="middle">Network</text></g>
+            <circle class="ring__one" cx="180" cy="110" r="58" stroke="url(#ringG)"/>
+            <circle class="ring__dot" cx="180" cy="110" r="3.5"/>
+          </svg>
+        </div>
+        <div class="cell__read">
+          <div class="cell__num"><span class="cnt" data-to="1">1</span></div>
+          <div class="cell__unit mono">Platform</div>
+        </div>
+      </article>
+      <article class="cell" id="cellBw">
+        <span class="tk tk--tl"></span><span class="tk tk--tr"></span><span class="tk tk--bl"></span><span class="tk tk--br"></span>
+        <div class="cell__viz"><canvas id="lanes" aria-hidden="true"></canvas></div>
+        <div class="cell__read">
+          <div class="cell__num"><span class="cnt" data-to="2">2</span></div>
+          <div class="cell__unit mono">Pb/s</div>
+        </div>
+      </article>
+      <article class="cell" id="cellPj">
+        <span class="tk tk--tl"></span><span class="tk tk--tr"></span><span class="tk tk--bl"></span><span class="tk tk--br"></span>
+        <div class="cell__viz">
+          <svg class="gauge" viewBox="0 0 360 220" aria-hidden="true">
+            <defs>
+              <linearGradient id="gaugeG" x1="0" x2="1"><stop offset="0" stop-color="#1282E9"/><stop offset="1" stop-color="#DF1119"/></linearGradient>
+              <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" class="hatch"/></pattern>
+            </defs>
+            <g class="g__ticks" id="gTicks"></g>
+            <rect class="g__track" x="20" y="108" width="320" height="22" rx="3"/>
+            <rect class="g__over" x="116" y="108" width="224" height="22" fill="url(#hatch)"/>
+            <rect class="g__fill" id="gFill" x="20" y="108" width="96" height="22" rx="3" fill="url(#gaugeG)"/>
+            <g class="g__mark" id="gMark" transform="translate(116 0)"><line x1="0" y1="72" x2="0" y2="146"/><path d="M-6 66h12l-6 8z"/></g>
+          </svg>
+        </div>
+        <div class="cell__read">
+          <div class="cell__num"><span class="cell__lt">&lt;</span><span class="cnt" data-to="3">3</span></div>
+          <div class="cell__unit mono">pJ / bit</div>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta-strip">
+      <span class="cta-strip__ic" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+      <p>For more details on the SxC™ Connector, download the product brief now.</p>
+      <a class="btn btn--solid" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLUTIONS ============ -->
+<section class="sol" id="solutions">
+  <div class="sol__track" id="solTrack">
+    <div class="sol__pin">
+      <div class="film" id="film">
+        <div class="shot" data-shot="0">
+          <img class="sd" src="assets/img2/s-engine.jpg" srcset="assets/img2/s-engine-m.jpg 1280w, assets/img2/s-engine.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="The Mixx optical engine with its fiber array" width="2560" height="1440">
+          <img class="sl" src="assets/img2/s-engine-l.jpg" srcset="assets/img2/s-engine-l-m.jpg 1280w, assets/img2/s-engine-l.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="" width="2560" height="1440">
+          <div class="cos">
+            <span class="co co--l" style="--x:20%;--y:57%" data-d="0"><i></i><b class="mono">Fiber array</b></span>
+            <span class="co co--t" style="--x:53%;--y:36%" data-d="1"><i></i><b class="mono">Optical Engine</b></span>
+            <span class="co co--r" style="--x:77%;--y:38%" data-d="2"><i></i><b class="mono">Substrate</b></span>
+          </div>
+        </div>
+        <div class="shot" data-shot="1">
+          <img class="sd" src="assets/img2/s-package.jpg" srcset="assets/img2/s-package-m.jpg 1280w, assets/img2/s-package.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="The optical engine beside the XPU package" width="2560" height="1440">
+          <img class="sl" src="assets/img2/s-package-l.jpg" srcset="assets/img2/s-package-l-m.jpg 1280w, assets/img2/s-package-l.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="" width="2560" height="1440">
+          <div class="cos">
+            <span class="co co--l" style="--x:33%;--y:54%" data-d="0"><i></i><b class="mono">Optical Engine</b></span>
+            <span class="co co--r" style="--x:70%;--y:37%" data-d="1"><i></i><b class="mono">XPU</b></span>
+          </div>
+        </div>
+        <div class="shot" data-shot="2">
+          <img class="sd" src="assets/img2/s-system.jpg" srcset="assets/img2/s-system-m.jpg 1280w, assets/img2/s-system.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="The Mixx system tray with fiber I/O, compute and liquid cooling" width="2560" height="1440">
+          <img class="sl" src="assets/img2/s-system-l.jpg" srcset="assets/img2/s-system-l-m.jpg 1280w, assets/img2/s-system-l.jpg 2560w" sizes="(max-width:640px) 205vw, (orientation:portrait) 132vw, 100vw" alt="" width="2560" height="1440">
+          <div class="cos">
+            <span class="co co--l" style="--x:24%;--y:56%" data-d="0"><i data-n="1"></i><b class="mono">Optical I/O</b></span>
+            <span class="co co--t" style="--x:55%;--y:42%" data-d="1"><i data-n="3"></i><b class="mono">XPU + Optical Engine</b></span>
+          </div>
+        </div>
+      </div>
+      <div class="sol__shade"></div>
+
+      <div class="sol__ui wrap">
+        <header class="sol__head">
+          <p class="eyebrow mono"><i class="dot"></i>Our Solutions</p>
+          <h2 class="h2">Unifying Compute, Memory, and Network for Next-Gen AI Performance.</h2>
+        </header>
+
+        <div class="sol__foot">
+          <div class="chaps">
+            <article class="chap is-on" data-chap="0">
+              <p class="chap__tag mono"><span>01</span>The Engine</p>
+              <h3 class="chap__title">The Engine Driving Next-Gen AI:</h3>
+              <p class="chap__body">The foundational block that seamlessly unifies compute, network, and memory, unleashing unparalleled AI performance.</p>
+            </article>
+            <article class="chap" data-chap="1">
+              <p class="chap__tag mono"><span>02</span>The Package</p>
+              <h3 class="chap__title">Enabling Limitless Compute:</h3>
+              <p class="chap__body">Integrating Mixx’s Optical Engine with core compute to ignite a new era of intelligence. Powering super XPUs with lightning-fast connectivity.</p>
+            </article>
+            <article class="chap" data-chap="2">
+              <p class="chap__tag mono"><span>03</span>The System</p>
+              <h3 class="chap__title">Exaflop computing with petabit connectivity:</h3>
+              <p class="chap__body">Transforming rack scale connectivity with our innovative fabric for sustainable architectures</p>
+            </article>
+          </div>
+
+          <div class="sol__side">
+            <a class="btn btn--line btn--sm sol__more" href="https://mixxtech.io/technology/"><span class="roll" data-t="Know More"><i>Know More</i></span><span class="port"><svg class="a1" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="a2" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+            <nav class="chapnav" aria-label="Solutions">
+              <button data-goto="0" class="is-on"><span class="mono">01</span><b>The Engine</b><i><em></em></i></button>
+              <button data-goto="1"><span class="mono">02</span><b>The Package</b><i><em></em></i></button>
+              <button data-goto="2"><span class="mono">03</span><b>The System</b><i><em></em></i></button>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="feat">
+  <div class="wrap bento">
+
+    <article class="card card--intel">
+      <div class="card__viz">
+        <div class="fabric" id="fabric">
+          <svg id="iso" viewBox="100 36 440 236" aria-hidden="true"></svg>
+        </div>
+        <div class="legend mono"><span><i class="sw sw--c"></i>Compute</span><span><i class="sw sw--m"></i>Memory</span><span><i class="sw sw--n"></i>Network</span></div>
+      </div>
+      <div class="card__txt">
+        <h3 class="h3">Mixx’d Intelligence</h3>
+        <p>Enabling intelligent orchestration with flexible resource allocation. Compute where you need it, when you need it.</p>
+      </div>
+      <a class="card__go" href="https://mixxtech.io/technology/" aria-label="Know More about Mixx’d Intelligence"><span class="mono">Know More</span><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+    </article>
+
+    <article class="card card--speed card--photo">
+      <div class="card__photo">
+        <img class="sd" src="assets/img2/speed-d.jpg" srcset="assets/img2/speed-d-m.jpg 800w, assets/img2/speed-d.jpg 1500w" sizes="(max-width:960px) 92vw, 42vw" alt="A clean beam of light leaving the SxC connector lens" width="1500" height="1500" loading="lazy">
+        <img class="sl" src="assets/img2/speed-l.jpg" srcset="assets/img2/speed-l-m.jpg 800w, assets/img2/speed-l.jpg 1500w" sizes="(max-width:960px) 92vw, 42vw" alt="" width="1500" height="1500" loading="lazy">
+      </div>
+      <div class="card__txt">
+        <h3 class="h3">Unmatched Speed</h3>
+        <p>Accelerating real-time inference and large-scale AI training through multi-petabit interfaces with low latency and high-throughput.</p>
+      </div>
+      <a class="card__go" href="https://mixxtech.io/product/" aria-label="Know More about the SxC connector"><span class="mono">Know More</span><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+    </article>
+
+    <article class="card card--rel card--photo">
+      <div class="card__photo">
+        <img class="sd" src="assets/img2/rel-d.jpg" srcset="assets/img2/rel-d-m.jpg 800w, assets/img2/rel-d.jpg 1500w" sizes="(max-width:960px) 92vw, 42vw" alt="The Mixx optical engine docked to an XPU package" width="1500" height="1500" loading="lazy">
+        <img class="sl" src="assets/img2/rel-l.jpg" srcset="assets/img2/rel-l-m.jpg 800w, assets/img2/rel-l.jpg 1500w" sizes="(max-width:960px) 92vw, 42vw" alt="" width="1500" height="1500" loading="lazy">
+      </div>
+      <div class="card__txt">
+        <h3 class="h3">Engineered For Reliability</h3>
+        <p>Siliconizing optical interconnects that seamlessly integrate with advanced ASICs. A reliability-first approach that reduces network complexity and ensures continuous operation for real-time AI workloads.</p>
+      </div>
+      <a class="card__go" href="https://mixxtech.io/technology/" aria-label="Know More about reliability"><span class="mono">Know More</span><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+    </article>
+
+    <article class="card card--future">
+      <div class="card__viz">
+        <svg id="future" viewBox="0 0 640 300" aria-hidden="true">
+          <defs>
+            <linearGradient id="fLine" x1="0" x2="1"><stop offset="0" stop-color="#DF1119"/><stop offset=".55" stop-color="#7A4BD6"/><stop offset="1" stop-color="#1282E9"/></linearGradient>
+            <linearGradient id="fArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1282E9" stop-opacity=".22"/><stop offset="1" stop-color="#1282E9" stop-opacity="0"/></linearGradient>
+            <clipPath id="fClip"><rect id="fClipR" x="0" y="0" width="0" height="300"/></clipPath>
+            <filter id="fGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+          </defs>
+          <g class="f__grid" id="fGrid"></g>
+          <path class="f__legacy" d="M24 238 C150 232 260 220 360 204 S530 176 616 166"/>
+          <g clip-path="url(#fClip)">
+            <path class="f__area" d="M24 232 C140 224 230 196 330 150 S500 64 616 44 L616 262 L24 262Z"/>
+            <path class="f__line" d="M24 232 C140 224 230 196 330 150 S500 64 616 44"/>
+          </g>
+          <line class="f__today" x1="330" y1="22" x2="330" y2="262"/>
+          <g class="f__node"><circle cx="330" cy="150" r="5"/></g>
+          <g class="f__head" id="fHead"><circle r="12" class="f__glow" filter="url(#fGlow)"/><circle r="5"/></g>
+          <text class="mono f__lbl" x="330" y="288" text-anchor="middle">Today</text>
+          <text class="mono f__lbl" x="616" y="288" text-anchor="end">Tomorrow</text>
+        </svg>
+      </div>
+      <div class="card__txt">
+        <h3 class="h3">Future-Proof</h3>
+        <p>Building today’s innovations with tomorrow’s technology, keep your infrastructure ahead of the curve with standards-compliant solutions.</p>
+      </div>
+      <a class="card__go" href="https://mixxtech.io/technology/" aria-label="Know More about Mixx technology"><span class="mono">Know More</span><i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></i></a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ TRANSPARENT VIEW ============ -->
+<section class="xr" id="xray" aria-label="Inside the Mixx system">
+  <div class="xr__stage">
+    <div class="xr__img">
+      <img class="sd" src="assets/img2/xray-d.jpg" srcset="assets/img2/xray-d-m.jpg 1400w, assets/img2/xray-d.jpg 2800w" sizes="100vw" alt="Top-down transparent view of the Mixx system tray" width="2800" height="1500" loading="lazy">
+      <img class="sl" src="assets/img2/xray-l.jpg" srcset="assets/img2/xray-l-m.jpg 1400w, assets/img2/xray-l.jpg 2800w" sizes="100vw" alt="" width="2800" height="1500" loading="lazy">
+    </div>
+    <span class="hs" style="--x:10.4%;--y:35.7%"><i></i><b class="mono">Optical I/O</b></span>
+    <span class="hs" style="--x:30%;--y:64.4%"><i data-n="2"></i><b class="mono">Fiber routing</b></span>
+    <span class="hs" style="--x:47.3%;--y:46.5%"><i></i><b class="mono">XPU + Optical Engine</b></span>
+    <span class="hs hs--l" style="--x:82.4%;--y:35.7%"><i data-n="4"></i><b class="mono">Liquid cooling</b></span>
+  </div>
+  <ol class="xr__legend wrap"><li><span>1</span>Optical I/O</li><li><span>2</span>Fiber routing</li><li><span>3</span>XPU + Optical Engine</li><li><span>4</span>Liquid cooling</li></ol>
+  <div class="xr__cta wrap">
+    <a class="btn btn--solid btn--lg" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+    <a class="btn btn--line btn--lg" href="https://mixxtech.io/technology/"><span class="roll" data-t="Know More"><i>Know More</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="fcta">
+      <canvas class="fcta__lanes" id="footLanes" aria-hidden="true"></canvas>
+      <div class="fcta__in">
+        <p class="mono fcta__k"><span class="live">Email Us</span></p>
+        <a class="fcta__mail" href="mailto:info@mixxtech.io"><span>info@mixxtech.io</span></a>
+        <div class="fcta__btns">
+          <a class="btn btn--solid btn--lg" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+          <a class="btn btn--line btn--lg" href="https://mixxtech.io/contact/"><span class="roll" data-t="Contact"><i>Contact</i></span><span class="port"><svg class="a1" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg class="a2" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+      </div>
+      <a class="fcta__port" href="mailto:info@mixxtech.io" aria-label="Email Us"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+
+    <div class="foot__grid">
+      <div class="foot__col">
+        <p class="mono"><span>01</span>Product</p>
+        <a href="https://mixxtech.io/product/"><span class="roll" data-t="Product"><i>Product</i></span></a>
+        <a href="https://mixxtech.io/technology/"><span class="roll" data-t="Technology"><i>Technology</i></span></a>
+      </div>
+      <div class="foot__col">
+        <p class="mono"><span>02</span>Company</p>
+        <a href="https://mixxtech.io/about/"><span class="roll" data-t="About"><i>About</i></span></a>
+        <a href="https://mixxtech.io/leadership/"><span class="roll" data-t="Leadership"><i>Leadership</i></span></a>
+        <a href="https://mixxtech.io/careers/"><span class="roll" data-t="Careers"><i>Careers</i></span></a>
+        <a href="https://mixxtech.io/contact/"><span class="roll" data-t="Contact"><i>Contact</i></span></a>
+      </div>
+      <div class="foot__col">
+        <p class="mono"><span>03</span>Resources</p>
+        <a href="https://mixxtech.io/media/"><span class="roll" data-t="Media"><i>Media</i></span></a>
+        <a href="https://onwhitepaper.com/" target="_blank" rel="noopener"><span class="roll" data-t="OnWhitePaper"><i>OnWhitePaper</i></span></a>
+      </div>
+      <div class="foot__col">
+        <p class="mono"><span>04</span>Connect</p>
+        <a href="https://www.linkedin.com/company/mixxtech/" target="_blank" rel="noopener"><span class="roll" data-t="LinkedIn"><i>LinkedIn</i></span></a>
+        <a href="mailto:info@mixxtech.io"><span class="roll" data-t="Email Us"><i>Email Us</i></span></a>
+      </div>
+      <a class="foot__news" href="https://mixxtech.io/mixx-launches-sxc-connector-for-high-radix-scale-up-and-multi-petabit-connectivity/">
+        <span class="mono"><span class="live">Latest</span></span>
+        <span class="foot__ntitle">Mixx Launches SxC™ Connector for High-Radix Scale-Up and Multi-Petabit Connectivity</span>
+        <span class="link">Read More<i class="arw"></i></span>
+      </a>
+    </div>
+
+    <div class="sig" id="sig" aria-hidden="true">
+      <div class="sig__base"></div>
+      <div class="sig__lit"></div>
+    </div>
+
+    <div class="foot__bar">
+      <span>© 2026 Mixx Technologies, Inc. All Rights Reserved.</span>
+      <a class="totop" href="#top"><span class="roll" data-t="Back to top"><i>Back to top</i></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+
+<div class="mcta" id="mcta" aria-hidden="true">
+  <a class="btn btn--solid mcta__brief" href="https://mixxtech.io/product/#ds-open-popup-8"><span class="roll" data-t="Download Product Brief"><i>Download Product Brief</i></span><span class="port"><svg class="a1" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg><svg class="a2" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a>
+  <a class="mcta__mail" href="mailto:info@mixxtech.io" aria-label="Email Us"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/v2.js"></script>
+<script src="assets/v3.js"></script>
+<script type="module" src="assets/fabric3d.js"></script>
+</body>
+</html>

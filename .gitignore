@@ -1,0 +1,9 @@
+.DS_Store
+figma/
+dev/figma-export/
+node_modules/
+assets/src/
+assets/src2/
+assets/src3/
+assets/src4/
+assets/ref/
