@@ -340,3 +340,12 @@ a:hover>.roll::after,button:hover>.roll::after,a:hover .roll::after,.btn:hover .
 .newsbar__ctrl{flex:none;margin:0}
 .segs{margin:0}
 @media (max-width:640px){.newsbar__in{flex-wrap:wrap}.newsbar__ctrl{width:100%}}
+
+/* port icon: single centred icon; hover = soft pop + ring instead of slide */
+.port .a2{display:none}
+.port svg,.btn:hover .port svg,.btn:hover .port .a1{transform:none!important}
+.port{transition:background-color .4s,color .4s,transform .5s var(--e-out),box-shadow .5s var(--e-out)}
+.btn:hover .port{transform:scale(1.08)!important;box-shadow:0 0 0 5px rgba(255,255,255,.18)}
+.btn--line:hover .port{box-shadow:0 0 0 5px var(--line)}
+.btn:hover .port svg{animation:iconPop .5s var(--e-out)}
+@keyframes iconPop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}

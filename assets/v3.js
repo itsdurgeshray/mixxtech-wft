@@ -38,7 +38,7 @@
 
   /* ---------- magnetic buttons ---------- */
   if (fine && !FIGMA) {
-    $$('.btn, .fcta__port, .theme-btn').forEach(b => {
+    $$('.fcta__port').forEach(b => {
       b.addEventListener('pointermove', e => {
         const r = b.getBoundingClientRect();
         const dx = (e.clientX - r.left - r.width / 2) / (r.width / 2), dy = (e.clientY - r.top - r.height / 2) / (r.height / 2);

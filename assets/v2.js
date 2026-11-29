@@ -352,7 +352,7 @@
     film.style.setProperty('--fw', fw + 'px');
     film.style.setProperty('--fh', fh + 'px');
     const wide = W / H >= 1;
-    film.style.left = wide ? `calc(50% + ${Math.round(Math.min(W * .1, 170))}px)` : '50%';
+    film.style.left = '50%';
     film.style.top = wide ? '54%' : '47%';
   };
   sizeFilm(); addEventListener('resize', () => { sizeFilm(); renderStory(lastP); });
