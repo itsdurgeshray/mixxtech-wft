@@ -301,3 +301,10 @@ a:hover>.roll::after,button:hover>.roll::after,a:hover .roll::after,.btn:hover .
 .figma .co--l i::before{left:auto;right:-4px}
 .figma .mcta,.figma .scrim,.figma .sheet{display:none}
 .figma .sol__head.is-docked .h2{transform:none;font-size:28.8px}
+/* feather the story film into the stage on every side (no visible image edges) */
+.sol__shade::before{display:none}
+.film,.figma .film{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,transparent 0%,#000 16%,#000 84%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 14%,#000 86%,transparent 100%);mask-composite:intersect}
+/* mega menu always matches the bar width (incl. compact state) */
+.mega{max-width:calc(var(--wrap) - 2*var(--gut) + 32px);transition:height .5s var(--e-out),opacity .3s,transform .5s var(--e-out),visibility .3s,max-width .7s var(--e-out)}
+.nav.is-compact .mega{max-width:980px}
