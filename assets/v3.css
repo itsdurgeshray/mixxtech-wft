@@ -315,3 +315,28 @@ a:hover>.roll::after,button:hover>.roll::after,a:hover .roll::after,.btn:hover .
   .hero__body{margin:0 auto;padding-top:0}
   .newsbar{position:absolute;left:0;right:0;bottom:0}
 }
+/* hero copy sits slightly above centre */
+@media (min-width:961px) and (orientation:landscape){.hero__body{padding-bottom:9vh}}
+/* minimal news line: no card, single hairline, quiet controls */
+.newsbar__in{background:none;border:0;border-top:1px solid var(--line);border-radius:0;-webkit-backdrop-filter:none;backdrop-filter:none;padding:16px 0 0;gap:24px}
+.newsbar__meta{flex-direction:row;align-items:center;gap:12px;min-width:0;padding-right:0;border-right:0}
+.newsbar__count{display:none}
+.nb__eyebrow{display:none}
+.nb__title{font-size:14px;font-weight:500;color:var(--ink-2)}
+.nb .link{font-size:13px}
+.newsbar__ctrl{padding-left:0;border-left:0;gap:4px}
+.newsbar__ctrl .rnd{width:30px;height:30px;border-color:transparent}
+.newsbar__ctrl .rnd:hover{border-color:var(--line-2)}
+.segs button{width:18px}
+@media (max-width:640px){.newsbar__in{padding-top:14px}.newsbar__ctrl{border-top:0;padding-top:0}}
+/* news line: one aligned row, no arrows */
+.newsbar__in{display:flex;align-items:center;gap:20px}
+.newsbar__meta{flex:none}
+.newsbar__track{flex:1;min-width:0}
+.nb{display:block}
+.nb__cta,.newsbar__ctrl .rnd{display:none}
+.nb__title{display:block;line-height:1.4}
+.nb:hover .nb__title{color:var(--ink)}
+.newsbar__ctrl{flex:none;margin:0}
+.segs{margin:0}
+@media (max-width:640px){.newsbar__in{flex-wrap:wrap}.newsbar__ctrl{width:100%}}
